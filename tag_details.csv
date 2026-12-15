@@ -1,0 +1,201 @@
+jd_id,raw,canonical,verdict,reason
+JD001,Statistics,Statistics,correct,required skill
+JD001,Microsoft Excel,Microsoft Excel,correct,required skill
+JD001,Teamwork,,wrong,not in skill list
+JD001,Python,Python,correct,required skill
+JD002,TypeScript,TypeScript,correct,required skill
+JD002,JavaScript,JavaScript,correct,required skill
+JD002,CSS,CSS,correct,required skill
+JD003,REST APIs,REST APIs,correct,required skill
+JD003,PostgreSQL,PostgreSQL,correct,required skill
+JD003,Node,Node.js,correct,required skill
+JD003,Leadership,,wrong,not in skill list
+JD003,Docker,Docker,correct,required skill
+JD004,SEO,SEO,correct,nice-to-have skill
+JD004,WordPress,WordPress,correct,required skill
+JD004,Research,Research,correct,required skill
+JD004,Content Writing,Content Writing,correct,required skill
+JD004,SAP,SAP,wrong,not asked for in description
+JD005,Email Marketing,Email Marketing,correct,required skill
+JD005,Google Analytics,Google Analytics,correct,required skill
+JD005,Canva,Canva,correct,required skill
+JD005,Copywriting,Copywriting,correct,required skill
+JD005,Machine Learning,Machine Learning,wrong,not asked for in description
+JD005,Social Media Marketing,Social Media Marketing,correct,nice-to-have skill
+JD006,Design Systems,Design Systems,correct,required skill
+JD006,User Research,User Research,correct,required skill
+JD006,Wireframing,Wireframing,correct,required skill
+JD006,Figma,Figma,correct,required skill
+JD007,Financial Modeling,Financial Modelling,correct,required skill
+JD007,Accounting,Accounting,correct,required skill
+JD007,Microsoft Excel,Microsoft Excel,correct,required skill
+JD007,GST,GST,correct,required skill
+JD007,Kubernetes,Kubernetes,wrong,not asked for in description
+JD008,Python,Python,correct,required skill
+JD008,Statistics,Statistics,correct,required skill
+JD008,SQL,SQL,correct,required skill
+JD008,Time Management,,wrong,not in skill list
+JD008,PyTorch,PyTorch,correct,required skill
+JD009,Zendesk,Zendesk,correct,nice-to-have skill
+JD009,Customer Support,Customer Support,correct,required skill
+JD009,Written English,Written English,correct,required skill
+JD010,Recruiting,Recruiting,correct,required skill
+JD011,SQL,SQL,correct,required skill
+JD011,Power BI,Power BI,correct,required skill
+JD011,Data Cleaning,Data Cleaning,correct,required skill
+JD011,Leadership,,wrong,not in skill list
+JD011,Python,Python,correct,nice-to-have skill
+JD011,Tableau,Tableau,correct,required skill
+JD011,Microsoft Excel,Microsoft Excel,correct,required skill
+JD012,TypeScript,TypeScript,correct,required skill
+JD012,Kubernetes,Kubernetes,wrong,not asked for in description
+JD012,CSS,CSS,correct,required skill
+JD012,Git,Git,correct,required skill
+JD013,Problem Solving,,wrong,not in skill list
+JD013,Python,Python,correct,required skill
+JD013,Node,Node.js,correct,required skill
+JD014,Research,Research,correct,required skill
+JD014,SEO,SEO,correct,required skill
+JD015,Email Marketing,Email Marketing,correct,required skill
+JD015,Copywriting,Copywriting,correct,required skill
+JD015,Leadership,,wrong,not in skill list
+JD015,Google Analytics,Google Analytics,correct,required skill
+JD016,Prototyping,Prototyping,correct,required skill
+JD016,Design Systems,Design Systems,correct,required skill
+JD017,Tally,Tally,correct,required skill
+JD017,Accounting,Accounting,correct,required skill
+JD017,Financial Modeling,Financial Modelling,correct,required skill
+JD018,Pandas,Pandas,correct,required skill
+JD018,SQL,SQL,correct,required skill
+JD018,Machine Learning,Machine Learning,correct,required skill
+JD018,PyTorch,PyTorch,correct,required skill
+JD018,Blockchain,Blockchain,wrong,not asked for in description
+JD019,Microsoft Excel,Microsoft Excel,correct,required skill
+JD019,Teamwork,,wrong,not in skill list
+JD019,Customer Support,Customer Support,correct,required skill
+JD020,Recruiting,Recruiting,correct,required skill
+JD020,Interviewing,Interviewing,correct,required skill
+JD020,Excel,Microsoft Excel,correct,required skill
+JD021,Tableau,Tableau,correct,required skill
+JD021,Data Cleaning,Data Cleaning,correct,required skill
+JD021,SQL,SQL,correct,required skill
+JD021,Statistics,Statistics,correct,required skill
+JD022,Git,Git,correct,nice-to-have skill
+JD022,React,React,correct,required skill
+JD022,CSS,CSS,correct,required skill
+JD022,TypeScript,TypeScript,correct,required skill
+JD022,JS,JavaScript,correct,required skill
+JD023,Node,Node.js,correct,required skill
+JD023,Docker,Docker,correct,required skill
+JD023,API,REST APIs,correct,required skill
+JD023,Python,Python,correct,required skill
+JD023,PostgreSQL,PostgreSQL,correct,nice-to-have skill
+JD023,Communication,,wrong,not in skill list
+JD024,WordPress,WordPress,correct,required skill
+JD024,Copy Editing,Copy Editing,correct,required skill
+JD024,SEO,SEO,correct,required skill
+JD025,Email Marketing,Email Marketing,correct,required skill
+JD025,Leadership,,wrong,not in skill list
+JD025,Google Analytics,Google Analytics,correct,required skill
+JD025,Kubernetes,Kubernetes,wrong,not asked for in description
+JD025,Canva,Canva,correct,required skill
+JD026,Leadership,,wrong,not in skill list
+JD026,Design Systems,Design Systems,correct,required skill
+JD026,Wireframing,Wireframing,correct,required skill
+JD026,Figma,Figma,correct,required skill
+JD027,Problem Solving,,wrong,not in skill list
+JD027,Tally,Tally,correct,required skill
+JD027,Financial Modeling,Financial Modelling,correct,required skill
+JD028,Pandas,Pandas,correct,required skill
+JD028,Python,Python,correct,nice-to-have skill
+JD028,PyTorch,PyTorch,correct,required skill
+JD029,Microsoft Excel,Microsoft Excel,correct,required skill
+JD029,Written English,Written English,correct,required skill
+JD029,Customer Support,Customer Support,correct,nice-to-have skill
+JD030,Excel,Microsoft Excel,correct,required skill
+JD030,Recruiting,Recruiting,correct,required skill
+JD030,HR Operations,HR Operations,correct,required skill
+JD030,Blockchain,Blockchain,wrong,not asked for in description
+JD030,Leadership,,wrong,not in skill list
+JD031,Data Cleaning,Data Cleaning,correct,required skill
+JD031,Python,Python,correct,required skill
+JD031,Communication,,wrong,not in skill list
+JD031,Excel,Microsoft Excel,correct,required skill
+JD031,Statistics,Statistics,correct,required skill
+JD032,HTML,HTML,correct,required skill
+JD032,Git,Git,correct,required skill
+JD032,React,React,correct,required skill
+JD032,JavaScript,JavaScript,correct,required skill
+JD033,Node.js,Node.js,correct,required skill
+JD033,Postgres,PostgreSQL,correct,required skill
+JD033,Python,Python,correct,required skill
+JD033,Git,Git,correct,required skill
+JD034,WordPress,WordPress,correct,required skill
+JD034,Content Writing,Content Writing,correct,required skill
+JD034,Research,Research,correct,required skill
+JD034,SEO,SEO,correct,nice-to-have skill
+JD035,Google Analytics,Google Analytics,correct,required skill
+JD035,Canva,Canva,correct,required skill
+JD035,Blockchain,Blockchain,wrong,not asked for in description
+JD035,Email Marketing,Email Marketing,correct,required skill
+JD035,Social Media Marketing,Social Media Marketing,correct,nice-to-have skill
+JD035,Copywriting,Copywriting,correct,required skill
+JD036,Wireframing,Wireframing,correct,required skill
+JD036,Figma,Figma,correct,required skill
+JD036,User Research,User Research,correct,required skill
+JD037,Financial Modelling,Financial Modelling,correct,required skill
+JD037,Accounting,Accounting,correct,required skill
+JD037,Tally,Tally,correct,required skill
+JD038,SQL,SQL,correct,required skill
+JD038,Python,Python,correct,required skill
+JD038,Machine Learning,Machine Learning,correct,nice-to-have skill
+JD038,Pandas,Pandas,correct,required skill
+JD038,PyTorch,PyTorch,correct,required skill
+JD038,Statistics,Statistics,correct,required skill
+JD039,Zendesk,Zendesk,correct,nice-to-have skill
+JD039,Written English,Written English,correct,required skill
+JD039,Microsoft Excel,Microsoft Excel,correct,required skill
+JD039,Teamwork,,wrong,not in skill list
+JD039,Customer Support,Customer Support,correct,required skill
+JD040,Recruiting,Recruiting,correct,required skill
+JD040,Microsoft Excel,Microsoft Excel,correct,required skill
+JD040,Interviewing,Interviewing,correct,required skill
+JD040,Leadership,,wrong,not in skill list
+JD040,SAP,SAP,wrong,not asked for in description
+JD040,HR Operations,HR Operations,correct,nice-to-have skill
+JD041,Machine Learning,Machine Learning,wrong,not asked for in description
+JD041,Data Cleaning,Data Cleaning,correct,required skill
+JD041,Microsoft Excel,Microsoft Excel,correct,required skill
+JD042,JavaScript,JavaScript,correct,required skill
+JD042,Git,Git,correct,required skill
+JD042,React,React,correct,required skill
+JD043,Node,Node.js,correct,required skill
+JD043,Git,Git,correct,nice-to-have skill
+JD044,SAP,SAP,wrong,not asked for in description
+JD044,Research,Research,correct,nice-to-have skill
+JD044,Content Writing,Content Writing,correct,required skill
+JD044,SEO,SEO,correct,required skill
+JD045,Email Marketing,Email Marketing,correct,required skill
+JD045,Social Media,Social Media Marketing,correct,required skill
+JD046,Wireframing,Wireframing,correct,nice-to-have skill
+JD046,Prototyping,Prototyping,correct,required skill
+JD046,User Research,User Research,correct,required skill
+JD046,Problem Solving,,wrong,not in skill list
+JD047,Accounting,Accounting,correct,nice-to-have skill
+JD047,Excel,Microsoft Excel,correct,required skill
+JD047,SAP,SAP,wrong,not asked for in description
+JD047,Tally,Tally,correct,required skill
+JD047,GST,GST,correct,required skill
+JD047,Financial Modeling,Financial Modelling,correct,required skill
+JD048,PyTorch,PyTorch,correct,nice-to-have skill
+JD048,SQL,SQL,correct,required skill
+JD048,Statistics,Statistics,correct,required skill
+JD048,Python,Python,correct,required skill
+JD048,Pandas,Pandas,correct,required skill
+JD048,ML,Machine Learning,correct,required skill
+JD049,Written English,Written English,correct,required skill
+JD049,Zendesk,Zendesk,correct,nice-to-have skill
+JD050,Interviewing,Interviewing,correct,nice-to-have skill
+JD050,Excel,Microsoft Excel,correct,required skill
+JD050,HR Operations,HR Operations,correct,required skill
+JD050,Recruiting,Recruiting,correct,required skill
