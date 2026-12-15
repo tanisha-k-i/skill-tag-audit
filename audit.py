@@ -1,17 +1,9 @@
 #!/usr/bin/env python3
 """Audit the model's skill tags against the job descriptions.
 
-The description text is the ground truth. A sentence that names a skill is
-treated as:
-  - optional, if it says "a plus", "nice to have" or "bonus if"
-  - required, otherwise
-
-A model tag is correct if it maps (after synonym mapping) to a skill the
-description asks for. Nice-to-have tags count as correct but are reported
-separately. A required skill with no tag is a miss.
-
-Usage:  python3 audit.py
-Writes: labels.csv, tag_details.csv  (and prints a summary)
+The descriptions are the ground truth: a skill is required when a sentence asks
+for it and nice-to-have when it is hedged. Tags are judged against that, and
+untagged required skills count as misses. Rewrites labels.csv and tag_details.csv.
 """
 
 import csv
@@ -124,13 +116,13 @@ def judge(tags, required, optional, lookup):
 
 
 def read_csv(path):
-    with open(path, newline="", encoding="utf-8") as handle:
-        return list(csv.DictReader(handle))
+    with open(path, newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
 
 
 def write_csv(path, rows, fields):
-    with open(path, "w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=fields)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=fields)
         writer.writeheader()
         writer.writerows(rows)
 
@@ -219,21 +211,21 @@ def main():
     precision = stats["correct"] / stats["tags"]
     recall = stats["required_covered"] / stats["required"]
 
-    print(f"Job descriptions audited : {len(jobs)}")
-    print(f"Model tags               : {stats['tags']}")
-    print(f"  correct                : {stats['correct']}")
-    print(f"  wrong                  : {stats['wrong']}")
-    print(f"    not in skill list    : {stats['out_of_list']}")
-    print(f"    in list, not asked   : {stats['not_asked']}")
-    print(f"    duplicate            : {stats['duplicate']}")
-    print(f"Tag precision            : {precision:.1%}  ({stats['correct']}/{stats['tags']})")
-    print(f"Required skills named    : {stats['required']}")
-    print(f"  covered by a tag       : {stats['required_covered']}")
-    print(f"  missed                 : {stats['required_missed']}")
-    print(f"Required recall          : {recall:.1%}  ({stats['required_covered']}/{stats['required']})")
-    print(f"Nice-to-have skills      : {stats['optional']}  (covered: {stats['optional_covered']})")
-    print(f"Tags saved by synonyms   : {stats['synonym_rescued']}")
-    print(f"JDs with >=1 wrong/miss  : {stats['jds_with_error']}/{len(jobs)}")
+    print(f"Job descriptions audited: {len(jobs)}")
+    print(f"Model tags: {stats['tags']}")
+    print(f"  correct: {stats['correct']}")
+    print(f"  wrong: {stats['wrong']}")
+    print(f"    not in skill list: {stats['out_of_list']}")
+    print(f"    in list, not asked: {stats['not_asked']}")
+    print(f"    duplicate: {stats['duplicate']}")
+    print(f"Tag precision: {precision:.1%} ({stats['correct']}/{stats['tags']})")
+    print(f"Required skills named: {stats['required']}")
+    print(f"  covered by a tag: {stats['required_covered']}")
+    print(f"  missed: {stats['required_missed']}")
+    print(f"Required recall: {recall:.1%} ({stats['required_covered']}/{stats['required']})")
+    print(f"Nice-to-have skills: {stats['optional']} (covered: {stats['optional_covered']})")
+    print(f"Tags saved by synonyms: {stats['synonym_rescued']}")
+    print(f"JDs with >=1 wrong/miss: {stats['jds_with_error']}/{len(jobs)}")
 
 
 if __name__ == "__main__":
